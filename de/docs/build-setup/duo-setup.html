@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.8.1">
 <title data-rh="true">Duo Setup | SpoolEase</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://www.spoolease.io/de/img/spoolease-social-card.png"><meta data-rh="true" name="twitter:image" content="https://www.spoolease.io/de/img/spoolease-social-card.png"><meta data-rh="true" property="og:url" content="https://www.spoolease.io/de/docs/build-setup/duo-setup"><meta data-rh="true" property="og:locale" content="de"><meta data-rh="true" property="og:locale:alternate" content="en"><meta data-rh="true" name="docusaurus_locale" content="de"><meta data-rh="true" name="docsearch:language" content="de"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Duo Setup | SpoolEase"><meta data-rh="true" name="description" content="SpoolEase Duo befindet sich noch in der Beta-Phase, daher ist die Einrichtung weniger unkompliziert, aber nicht schwierig."><meta data-rh="true" property="og:description" content="SpoolEase Duo befindet sich noch in der Beta-Phase, daher ist die Einrichtung weniger unkompliziert, aber nicht schwierig."><link data-rh="true" rel="icon" href="/de/img/spoolease-logo.png"><link data-rh="true" rel="canonical" href="https://www.spoolease.io/de/docs/build-setup/duo-setup"><link data-rh="true" rel="alternate" href="https://www.spoolease.io/docs/build-setup/duo-setup" hreflang="en"><link data-rh="true" rel="alternate" href="https://www.spoolease.io/de/docs/build-setup/duo-setup" hreflang="de"><link data-rh="true" rel="alternate" href="https://www.spoolease.io/docs/build-setup/duo-setup" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Build & Setup","item":"https://www.spoolease.io/de/docs/build-setup/"},{"@type":"ListItem","position":2,"name":"Duo Setup","item":"https://www.spoolease.io/de/docs/build-setup/duo-setup"}]}</script><link rel="stylesheet" href="/de/assets/css/styles.c13a95f9.css">
-<script src="/de/assets/js/runtime~main.84be79ca.js" defer="defer"></script>
+<script src="/de/assets/js/runtime~main.f551cb0a.js" defer="defer"></script>
 <script src="/de/assets/js/main.e0b684e3.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
@@ -19,7 +19,7 @@
 <li>Fahren Sie unten mit <a href="#einrichten-der-lokalen-scale">Einrichten der lokalen Scale</a> fort.</li>
 </ol>
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="bestehende-benutzer">Bestehende Benutzer<a href="#bestehende-benutzer" class="hash-link" aria-label="Direkter Link zur Bestehende Benutzer" title="Direkter Link zur Bestehende Benutzer">​</a></h2>
-<p>Diese Anleitung richtet sich an Benutzer, die ihre Console aktualisieren und wegen des neuen Schritts zur Aktualisierung des Flash-Layouts den sichersten Weg wählen möchten. Daher ist der Aktualisierungsprozess vorerst zweistufig.</p>
+<p>Diese Anleitung richtet sich an Benutzer, die ihre Console von einer Version <strong>vor 0.8.x</strong> aktualisieren und dabei das Flash-Layout möglichst sicher umstellen möchten.</p>
 <ol>
 <li>
 <p>Sichern Sie für alle Fälle die Spulendatenbank über die SpoolEase-Webanwendung.</p>
@@ -35,15 +35,10 @@
 </ol>
 <p>Sie haben nun eine Sicherung des gesamten Flash-Speichers, sodass Sie zurückkehren können, falls etwas schiefgeht.</p>
 <ol start="3">
-<li>Aktualisieren Sie die Console über den Bildschirm Software Update auf dem Gerät auf die dort angezeigte neueste Version (derzeit 0.7.7).</li>
-</ol>
-<h4 class="anchor anchorWithStickyNavbar_LWe7" id="aktualisierung-auf-080-bx">Aktualisierung auf 0.8.0-b.x<a href="#aktualisierung-auf-080-bx" class="hash-link" aria-label="Direkter Link zur Aktualisierung auf 0.8.0-b.x" title="Direkter Link zur Aktualisierung auf 0.8.0-b.x">​</a></h4>
-<ol start="4">
 <li>
-<p>Gehen Sie in der SpoolEase-Webanwendung (erreichbar über <a href="http://device-ip" target="_blank" rel="noopener noreferrer">http://device-ip</a>) zum <strong>Zahnradsymbol</strong> (oben rechts) -&gt; Registerkarte <strong>&quot;Debug&quot;</strong> -&gt; Abschnitt <strong>&quot;One-Off update&quot;</strong>, geben Sie im Eingabefeld für den Namen des Console-Updates <em><strong>Update-To-Duo</strong></em> ein und drücken Sie die Schaltfläche <strong>&quot;Update Console&quot;</strong>.<br>
-<!-- -->Dadurch wird die Duo-Firmware erneut aktualisiert.
-Anschließend durchläuft das Gerät ein <strong>&#x27;One Time Flash Layout Update&#x27;</strong>, je nach Zustand des zu aktualisierenden Geräts möglicherweise zweimal.
-Sobald dies abgeschlossen ist, verwendet Ihr Duo Version 0.8.0-b.7 oder höher und ist bereit, die lokale Scale zu aktivieren.</p>
+<p>Aktualisieren Sie die Console über den Bildschirm <strong>Software Update</strong> auf die dort angezeigte neueste Beta-Version (derzeit 0.8.2-b.x).
+Die Firmware wird wie gewohnt aktualisiert. Anschließend durchläuft das Gerät ein <strong>&quot;One Time Flash Layout Update&quot;</strong>, je nach Gerätezustand möglicherweise zweimal.
+Danach verwendet Ihr Duo Version 0.8.2-b.9 oder höher, und Sie können die lokale Scale aktivieren.</p>
 </li>
 <li>
 <p>Fahren Sie unten mit <a href="#einrichten-der-lokalen-scale">Einrichten der lokalen Scale</a> fort.</p>
